@@ -1,0 +1,6 @@
+Datos:
+host:gondola.proxy.rlwy.net
+Port:40809
+database:railway
+Nombre de usuario: postgres
+contraseña: gVGvsyyMauTSYTpFwemcKILhuLuvUacf
